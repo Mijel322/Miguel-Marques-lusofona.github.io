@@ -1,0 +1,9 @@
+body {
+    background-color: #696868;
+}
+
+/* CSS - Cascade Style Sheet (folha de estilos)
+   Conjunto de regras que determinam como o browser deve apresentar o conteúdo.
+   Cada regra é formada por:
+   Seletor → Capaz de identificar um ou vários elementos do documento HTML (body)
+   Declarações → Pares propriedade: valor (background-color: #b3b3b3;) */
