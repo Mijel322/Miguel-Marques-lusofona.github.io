@@ -1,0 +1,16 @@
+<svg width="621" height="621" viewBox="0 0 621 621" xmlns="http://www.w3.org/2000/svg">
+<g>
+<text x="50" y="100" font-size="60" fill="#e91e63">Web</text>
+<text x="200" y="200" font-size="40" fill="#00bcd4">CSS</text>
+<text x="400" y="300" font-size="80" fill="#8bc34a">Web</text>
+<text x="100" y="400" font-size="70" fill="#ffc107">Web</text>
+<text x="300" y="500" font-size="50" fill="#3f51b5">HTML</text>
+<text x="500" y="100" font-size="30" fill="#ff5722">JavaScript</text>
+<text x="350" y="150" font-size="40" fill="#009688">Interfaces</text>
+<text x="150" y="300" font-size="30" fill="#4caf50">React</text>
+<text x="250" y="350" font-size="20" fill="#f44336">CSS</text>
+<text x="450" y="400" font-size="30" fill="#9c27b0">HTML</text>
+<text x="100" y="500" font-size="20" fill="#607d8b">JavaScript</text>
+<text x="500" y="500" font-size="20" fill="#795548">Interfaces</text>
+</g>
+</svg>
